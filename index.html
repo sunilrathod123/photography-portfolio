@@ -1,0 +1,1311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shree Creation  | Photography & Creative Films Pune</title>
+
+<meta name="description" content="Professional photography, cinematic reels, product shoots, real estate photography and business content creation in Pune.">
+
+<meta name="theme-color" content="#111111">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --bg: #111111;
+    --surface: #191919;
+    --white: #f6f3ed;
+    --muted: #a6a39d;
+    --gold: #c9a875;
+    --border: rgba(255,255,255,.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: auto;
+}
+
+/* NAVBAR */
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(17,17,17,.88);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    list-style: none;
+    font-size: 13px;
+    color: #d2d0ca;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-cta {
+    border: 1px solid var(--gold);
+    padding: 12px 20px;
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.nav-cta:hover {
+    background: var(--gold);
+    color: #111;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.2)),
+    url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=2200&q=90')
+    center/cover;
+}
+
+.hero-content {
+    padding-top: 100px;
+    max-width: 800px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1.06;
+    font-weight: 500;
+}
+
+.hero h1 em {
+    color: var(--gold);
+    font-weight: 500;
+}
+
+.hero p {
+    color: #dedbd4;
+    max-width: 490px;
+    line-height: 1.9;
+    margin: 28px 0 35px;
+    font-size: 15px;
+}
+
+.btn {
+    display: inline-flex;
+    padding: 17px 27px;
+    background: var(--gold);
+    color: #151515;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s;
+    border: 1px solid var(--gold);
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--gold);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border-color: rgba(255,255,255,.5);
+    margin-left: 12px;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: black;
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 110px 0;
+}
+
+.section-heading {
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* INTRO */
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.intro-image {
+    height: 530px;
+}
+
+.intro-image img {
+    height: 100%;
+}
+
+.intro-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+.intro-text h2 span {
+    color: var(--gold);
+}
+
+.intro-text p {
+    color: var(--muted);
+    line-height: 2;
+    margin: 25px 0;
+    font-size: 14px;
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+    background: #171717;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 11px 20px;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    cursor: pointer;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--gold);
+    color: black;
+    border-color: var(--gold);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+}
+
+.gallery-item {
+    height: 370px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    height: 100%;
+    transition: .6s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 45%, rgba(0,0,0,.85));
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+}
+
+.gallery-overlay span {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.gallery-overlay h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin-top: 7px;
+}
+
+/* SERVICES */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.service-card {
+    padding: 38px 30px;
+    border: 1px solid var(--border);
+    min-height: 245px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-6px);
+}
+
+.service-number {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin: 25px 0 15px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* INDUSTRIES */
+
+.industries {
+    background: #191919;
+}
+
+.industry-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.industry-card {
+    height: 240px;
+    position: relative;
+    overflow: hidden;
+}
+
+.industry-card img {
+    height: 100%;
+    transition: .5s;
+}
+
+.industry-card:hover img {
+    transform: scale(1.1);
+}
+
+.industry-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.8));
+}
+
+.industry-card h3 {
+    position: absolute;
+    bottom: 22px;
+    left: 20px;
+    z-index: 2;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+/* PROCESS */
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.process-item {
+    border-top: 1px solid var(--gold);
+    padding-top: 25px;
+}
+
+.process-item span {
+    color: var(--gold);
+    font-size: 12px;
+}
+
+.process-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin: 17px 0;
+    font-weight: 500;
+}
+
+.process-item p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* LOCATIONS */
+
+.locations {
+    background: #191919;
+}
+
+.location-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.location-tags span {
+    padding: 13px 19px;
+    border: 1px solid var(--border);
+    font-size: 12px;
+    color: #d2d0ca;
+    transition: .3s;
+}
+
+.location-tags span:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+/* CTA */
+
+.cta {
+    text-align: center;
+    padding: 120px 20px;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+    url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1800&q=85')
+    center/cover;
+}
+
+.cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    color: #d0ccc5;
+    margin-bottom: 32px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 80px;
+}
+
+.contact-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.contact-detail {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+.contact-detail span {
+    color: var(--gold);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.contact-form {
+    display: grid;
+    gap: 17px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    background: #1c1c1c;
+    border: 1px solid var(--border);
+    padding: 17px;
+    color: white;
+    font-family: inherit;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: var(--gold);
+}
+
+.contact-form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.contact-form select option {
+    background: #191919;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 0;
+    border-top: 1px solid var(--border);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+
+.footer-content p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    font-size: 12px;
+    color: var(--gold);
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 57px;
+    height: 57px;
+    border-radius: 50%;
+    background: #25D366;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    z-index: 999;
+    box-shadow: 0 5px 25px rgba(0,0,0,.3);
+}
+
+/* REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        width: 100%;
+        background: #151515;
+        flex-direction: column;
+        padding: 30px;
+        gap: 25px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .intro-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .industry-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+
+    section {
+        padding: 75px 0;
+    }
+
+    .hero {
+        min-height: 90vh;
+    }
+
+    .hero h1 {
+        font-size: 57px;
+    }
+
+    .hero .btn {
+        margin: 5px 0;
+    }
+
+    .intro-image {
+        height: 350px;
+    }
+
+    .intro-text h2 {
+        font-size: 42px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 390px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .industry-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .industry-card {
+        height: 190px;
+    }
+
+    .industry-card h3 {
+        font-size: 18px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .btn-outline {
+        margin-left: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+<div class="container navbar">
+
+<a href="#" class="logo">FRAME<span>.</span></a>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#work">Our Work</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#industries">Industries</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<a class="nav-cta" href="#contact">LET'S CREATE</a>
+
+<button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="eyebrow">Photography · Films · Creative Studio</div>
+
+<h1>
+We Create<br>
+Visual Stories<br>
+<em>That Sell.</em>
+</h1>
+
+<p>
+From stunning photography to scroll-stopping Instagram reels,
+we help businesses build their brand, attract customers and
+stand out in a crowded market.
+</p>
+
+<a href="#work" class="btn">EXPLORE OUR WORK ↗</a>
+<a href="#contact" class="btn btn-outline">BOOK A SHOOT</a>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container intro-grid">
+
+<div class="intro-image reveal">
+<img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=1000&q=85" alt="Professional photographer with camera">
+</div>
+
+<div class="intro-text reveal">
+
+<div class="eyebrow">ABOUT Shree Creation </div>
+
+<h2>
+Turning Moments<br>
+Into <span>Experiences.</span>
+</h2>
+
+<p>
+We are a photography and creative content studio based in Pune.
+We work with brands, businesses and individuals to create
+high-quality visual content that makes an impact.
+</p>
+
+<p>
+Whether it's a luxury property, a beautiful restaurant,
+a new product or a memorable celebration, our goal is
+to capture it in a way that people remember.
+</p>
+
+<a href="#contact" class="btn">WORK WITH US ↗</a>
+
+</div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+
+<section class="portfolio" id="work">
+<div class="container">
+
+<div class="section-heading reveal">
+<div class="eyebrow">OUR SELECTED WORK</div>
+<h2>Through Our Lens.</h2>
+<p>A collection of visual stories, creative campaigns and experiences.</p>
+</div>
+
+<div class="filters">
+<button class="filter-btn active" data-filter="all">All Work</button>
+<button class="filter-btn" data-filter="food">Food & Cafe</button>
+<button class="filter-btn" data-filter="realestate">Real Estate</button>
+<button class="filter-btn" data-filter="product">Products</button>
+<button class="filter-btn" data-filter="events">Events</button>
+<button class="filter-btn" data-filter="fashion">Fashion</button>
+</div>
+
+<div class="gallery">
+
+<div class="gallery-item" data-category="food">
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=85" alt="Restaurant photography">
+<div class="gallery-overlay">
+<span>Food & Cafe</span>
+<h3>The Art of Dining</h3>
+</div>
+</div>
+
+<div class="gallery-item" data-category="realestate">
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85" alt="Interior photography">
+<div class="gallery-overlay">
+<span>Real Estate</span>
+<h3>Modern Living</h3>
+</div>
+</div>
+
+<div class="gallery-item" data-category="product">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85" alt="Product photography">
+<div class="gallery-overlay">
+<span>Product</span>
+<h3>Product Stories</h3>
+</div>
+</div>
+
+<div class="gallery-item" data-category="fashion">
+<img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85" alt="Fashion portrait">
+<div class="gallery-overlay">
+<span>Fashion</span>
+<h3>Portrait Culture</h3>
+</div>
+</div>
+
+<div class="gallery-item" data-category="events">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" alt="Wedding photography">
+<div class="gallery-overlay">
+<span>Events</span>
+<h3>Forever Moments</h3>
+</div>
+</div>
+
+<div class="gallery-item" data-category="realestate">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Luxury property">
+<div class="gallery-overlay">
+<span>Real Estate</span>
+<h3>Luxury Spaces</h3>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+<div class="container">
+
+<div class="section-heading reveal">
+<div class="eyebrow">WHAT WE DO</div>
+<h2>Our Creative Services.</h2>
+<p>Everything your brand needs to look its best.</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card reveal">
+<span class="service-number">01 / PHOTOGRAPHY</span>
+<h3>Business Photography</h3>
+<p>Professional brand images for businesses, offices, restaurants and commercial spaces.</p>
+</div>
+
+<div class="service-card reveal">
+<span class="service-number">02 / VIDEO</span>
+<h3>Instagram Reels</h3>
+<p>Creative short-form videos designed to capture attention and increase engagement.</p>
+</div>
+
+<div class="service-card reveal">
+<span class="service-number">03 / REAL ESTATE</span>
+<h3>Property Shoots</h3>
+<p>Premium interior, exterior and property walkthrough photography and videos.</p>
+</div>
+
+<div class="service-card reveal">
+<span class="service-number">04 / PRODUCTS</span>
+<h3>Product Shoots</h3>
+<p>High-quality product images and promotional videos for online and offline brands.</p>
+</div>
+
+<div class="service-card reveal">
+<span class="service-number">05 / EVENTS</span>
+<h3>Events & Weddings</h3>
+<p>Capturing celebrations, corporate events, special moments and experiences.</p>
+</div>
+
+<div class="service-card reveal">
+<span class="service-number">06 / SOCIAL MEDIA</span>
+<h3>Brand Content</h3>
+<p>Creative visual content for Instagram, advertising campaigns and digital marketing.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- INDUSTRIES -->
+
+<section class="industries" id="industries">
+<div class="container">
+
+<div class="section-heading reveal">
+<div class="eyebrow">WHO WE WORK WITH</div>
+<h2>Industries We Serve.</h2>
+<p>Helping Pune businesses turn their products and services into powerful visual brands.</p>
+</div>
+
+<div class="industry-grid">
+
+<div class="industry-card">
+<img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80" alt="Cafe">
+<h3>Cafes & Restaurants</h3>
+</div>
+
+<div class="industry-card">
+<img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=700&q=80" alt="Real estate">
+<h3>Real Estate</h3>
+</div>
+
+<div class="industry-card">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=700&q=80" alt="Gym">
+<h3>Gyms & Fitness</h3>
+</div>
+
+<div class="industry-card">
+<img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=700&q=80" alt="Salon">
+<h3>Salons & Beauty</h3>
+</div>
+
+<div class="industry-card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80" alt="Product">
+<h3>Retail & Products</h3>
+</div>
+
+<div class="industry-card">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Wedding">
+<h3>Weddings & Events</h3>
+</div>
+
+<div class="industry-card">
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80" alt="Office">
+<h3>Corporate Offices</h3>
+</div>
+
+<div class="industry-card">
+<img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=700&q=80" alt="Fashion">
+<h3>Fashion & Lifestyle</h3>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROCESS -->
+
+<section>
+<div class="container">
+
+<div class="section-heading reveal">
+<div class="eyebrow">HOW WE WORK</div>
+<h2>Simple. Creative. Professional.</h2>
+</div>
+
+<div class="process-grid">
+
+<div class="process-item">
+<span>STEP 01</span>
+<h3>Let's Connect</h3>
+<p>Tell us about your brand, business and creative requirements.</p>
+</div>
+
+<div class="process-item">
+<span>STEP 02</span>
+<h3>Plan The Shoot</h3>
+<p>We discuss concepts, locations, deliverables and timelines.</p>
+</div>
+
+<div class="process-item">
+<span>STEP 03</span>
+<h3>Capture Stories</h3>
+<p>Our creative team brings your vision to life through photography and video.</p>
+</div>
+
+<div class="process-item">
+<span>STEP 04</span>
+<h3>Deliver Content</h3>
+<p>Receive professionally edited visuals ready for your brand.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- LOCATIONS -->
+
+<section class="locations">
+<div class="container">
+
+<div class="section-heading reveal">
+<div class="eyebrow">OUR SERVICE LOCATIONS</div>
+<h2>Across Pune & Beyond.</h2>
+<p>Available for business shoots, commercial projects and events across Pune.</p>
+</div>
+
+<div class="location-tags">
+<span>Baner</span>
+<span>Balewadi</span>
+<span>Wakad</span>
+<span>Hinjawadi</span>
+<span>Kharadi</span>
+<span>Viman Nagar</span>
+<span>Koregaon Park</span>
+<span>Kalyani Nagar</span>
+<span>Hadapsar</span>
+<span>Magarpatta</span>
+<span>Kothrud</span>
+<span>Karve Nagar</span>
+<span>Deccan</span>
+<span>FC Road</span>
+<span>Pimple Saudagar</span>
+<span>Aundh</span>
+<span>Bavdhan</span>
+<span>Pashan</span>
+<span>Camp</span>
+<span>MG Road</span>
+<span>Undri</span>
+<span>NIBM</span>
+<span>Chakan</span>
+<span>Bhosari</span>
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+<div class="container reveal">
+
+<div class="eyebrow">LET'S CREATE SOMETHING AMAZING</div>
+
+<h2>Your Brand Deserves<br>To Be Seen.</h2>
+
+<p>Have a project in mind? Let's turn your vision into something unforgettable.</p>
+
+<a href="#contact" class="btn">START YOUR PROJECT ↗</a>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container contact-grid">
+
+<div class="contact-info">
+
+<div class="eyebrow">GET IN TOUCH</div>
+
+<h2>Let's Talk<br>About Your Project.</h2>
+
+<p>
+Whether you're a cafe owner, builder, business owner
+or planning an event, we'd love to work with you.
+</p>
+
+<div class="contact-detail">
+<span>LOCATION</span>
+Pune, Maharashtra, India
+</div>
+
+<div class="contact-detail">
+<span>EMAIL</span>
+sunilrathodm2222@gmail.com
+</div>
+
+<div class="contact-detail">
+<span>INSTAGRAM</span>
+shree.creation.7
+</div>
+
+</div>
+
+<form class="contact-form" id="contactForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="tel" id="phone" placeholder="Phone Number" required>
+
+<select id="service" required>
+<option value="">Select Your Requirement</option>
+<option>Business Photography</option>
+<option>Instagram Reels</option>
+<option>Real Estate Photography</option>
+<option>Product Photography</option>
+<option>Wedding & Events</option>
+<option>Social Media Content</option>
+<option>Other</option>
+</select>
+
+<input type="text" id="business" placeholder="Business / Brand Name">
+
+<textarea id="message" placeholder="Tell us about your project..."></textarea>
+
+<button class="btn" type="submit">
+SEND ENQUIRY VIA WHATSAPP ↗
+</button>
+
+</form>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container footer-content">
+
+<a href="#" class="logo">FRAME<span>.</span></a>
+
+<p>© 2026 Shree Creation . All rights reserved.</p>
+
+<div class="social-links">
+<a href="https://instagram.com/" target="_blank">INSTAGRAM ↗</a>
+<a href="https://youtube.com/" target="_blank">YOUTUBE ↗</a>
+</div>
+
+</div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a class="whatsapp" id="whatsappButton" href="#" target="_blank" aria-label="Chat on WhatsApp">
+◉
+</a>
+
+<script>
+
+// REPLACE WITH YOUR WHATSAPP NUMBER
+// Include country code, without + or spaces.
+
+const WHATSAPP_NUMBER = "+91 7038426824";
+
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("open");
+}
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("open");
+    });
+});
+
+// PORTFOLIO FILTER
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const galleryItems = document.querySelectorAll(".gallery-item");
+
+filterButtons.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
+
+        galleryItems.forEach(item => {
+
+            if (filter === "all" || item.dataset.category === filter) {
+                item.style.display = "block";
+            } else {
+                item.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+
+// SCROLL ANIMATION
+
+const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// WHATSAPP CONTACT FORM
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const service = document.getElementById("service").value;
+    const business = document.getElementById("business").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (!name || !phone || !service) {
+        alert("Please fill in all required fields.");
+        return;
+    }
+
+    const text = `
+Hello Shree Creation !
+
+I would like to enquire about your services.
+
+Name: ${name}
+Phone: ${phone}
+Business: ${business || "Not provided"}
+Service: ${service}
+
+Project Details:
+${message || "Not provided"}
+
+Please contact me.
+`;
+
+    const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+
+    window.open(url, "_blank");
+
+});
+
+// FLOATING WHATSAPP
+
+document.getElementById("whatsappButton").href =
+    "https://wa.me/" + WHATSAPP_NUMBER;
+
+</script>
+
+</body>
+</html>
