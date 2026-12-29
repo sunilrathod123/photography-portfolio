@@ -1,23 +1,18 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Shree Creation  | Photography & Creative Films Pune</title>
-
+<title>Shree Creation | Photography & Creative Films Pune</title>
 <meta name="description" content="Professional photography, cinematic reels, product shoots, real estate photography and business content creation in Pune.">
-
 <meta name="theme-color" content="#111111">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 
 <style>
-
 :root {
     --bg: #111111;
     --surface: #191919;
@@ -57,6 +52,11 @@ img {
 
 button {
     font: inherit;
+}
+
+.contact-form button:disabled {
+    opacity: .65;
+    cursor: not-allowed;
 }
 
 .container {
@@ -187,6 +187,7 @@ header {
     letter-spacing: 1px;
     transition: .3s;
     border: 1px solid var(--gold);
+    cursor: pointer;
 }
 
 .btn:hover {
@@ -630,7 +631,6 @@ footer {
 /* RESPONSIVE */
 
 @media(max-width: 900px) {
-
     .nav-links {
         display: none;
         position: absolute;
@@ -679,7 +679,6 @@ footer {
 }
 
 @media(max-width: 550px) {
-
     section {
         padding: 75px 0;
     }
@@ -741,7 +740,6 @@ footer {
         margin-left: 0;
     }
 }
-
 </style>
 </head>
 
@@ -805,8 +803,7 @@ stand out in a crowded market.
 </div>
 
 <div class="intro-text reveal">
-
-<div class="eyebrow">ABOUT Shree Creation </div>
+<div class="eyebrow">ABOUT Shree Creation</div>
 
 <h2>
 Turning Moments<br>
@@ -1102,9 +1099,7 @@ to capture it in a way that people remember.
 <div class="container reveal">
 
 <div class="eyebrow">LET'S CREATE SOMETHING AMAZING</div>
-
 <h2>Your Brand Deserves<br>To Be Seen.</h2>
-
 <p>Have a project in mind? Let's turn your vision into something unforgettable.</p>
 
 <a href="#contact" class="btn">START YOUR PROJECT ↗</a>
@@ -1120,7 +1115,6 @@ to capture it in a way that people remember.
 <div class="contact-info">
 
 <div class="eyebrow">GET IN TOUCH</div>
-
 <h2>Let's Talk<br>About Your Project.</h2>
 
 <p>
@@ -1166,9 +1160,12 @@ shree.creation.7
 
 <textarea id="message" placeholder="Tell us about your project..."></textarea>
 
-<button class="btn" type="submit">
-SEND ENQUIRY VIA WHATSAPP ↗
+<button class="btn" id="submitBtn" type="submit">
+SEND ENQUIRY ↗
 </button>
+
+<p id="formStatus" role="status" aria-live="polite"
+   style="margin-top:12px;font-size:14px;line-height:1.6;"></p>
 
 </form>
 
@@ -1182,28 +1179,28 @@ SEND ENQUIRY VIA WHATSAPP ↗
 
 <a href="#" class="logo">SHREE CREATION<span>.</span></a>
 
-<p>© 2026 Shree Creation . All rights reserved.</p>
+<p>© 2026 Shree Creation. All rights reserved.</p>
 
 <div class="social-links">
-<a href="https://instagram.com/" target="_blank">INSTAGRAM ↗</a>
-<a href="https://youtube.com/" target="_blank">YOUTUBE ↗</a>
+<a href="https://instagram.com/shree.creation.7" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+<a href="https://youtube.com/" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
 </div>
 
 </div>
 </footer>
 
-<!-- WHATSAPP FLOATING BUTTON -->
+<!-- FLOATING WHATSAPP BUTTON -->
 
-<a class="whatsapp" id="whatsappButton" href="#" target="_blank" aria-label="Chat on WhatsApp">
-◉
-</a>
+<a class="whatsapp" id="whatsappButton" href="#" target="_blank"
+   rel="noopener noreferrer" aria-label="Chat on WhatsApp">◉</a>
 
 <script>
 
-// REPLACE WITH YOUR WHATSAPP NUMBER
-// Include country code, without + or spaces.
+// WHATSAPP NUMBER: country code + number, digits only.
+const WHATSAPP_NUMBER = "917038426824";
 
-const WHATSAPP_NUMBER = "+91 7038426824";
+// CLOUDFLARE WORKER API
+const API_URL = "https://odd-brook-240a.sunilrathodm3.workers.dev";
 
 function toggleMenu() {
     document.getElementById("navLinks").classList.toggle("open");
@@ -1221,87 +1218,112 @@ const filterButtons = document.querySelectorAll(".filter-btn");
 const galleryItems = document.querySelectorAll(".gallery-item");
 
 filterButtons.forEach(button => {
-
     button.addEventListener("click", () => {
-
         filterButtons.forEach(btn => btn.classList.remove("active"));
         button.classList.add("active");
 
         const filter = button.dataset.filter;
 
         galleryItems.forEach(item => {
-
-            if (filter === "all" || item.dataset.category === filter) {
-                item.style.display = "block";
-            } else {
-                item.style.display = "none";
-            }
-
+            item.style.display =
+                (filter === "all" || item.dataset.category === filter)
+                ? "block"
+                : "none";
         });
-
     });
-
 });
 
 // SCROLL ANIMATION
 
 const observer = new IntersectionObserver(entries => {
-
     entries.forEach(entry => {
-
         if (entry.isIntersecting) {
             entry.target.classList.add("visible");
             observer.unobserve(entry.target);
         }
-
     });
-
 }, { threshold: 0.12 });
 
 document.querySelectorAll(".reveal").forEach(element => {
     observer.observe(element);
 });
 
-// WHATSAPP CONTACT FORM
+// CUSTOMER ENQUIRY SUBMISSION TO CLOUDFLARE D1
 
-document.getElementById("contactForm").addEventListener("submit", function(e) {
-
+document.getElementById("contactForm").addEventListener("submit", async function(e) {
     e.preventDefault();
 
+    const form = this;
     const name = document.getElementById("name").value.trim();
     const phone = document.getElementById("phone").value.trim();
     const service = document.getElementById("service").value;
     const business = document.getElementById("business").value.trim();
     const message = document.getElementById("message").value.trim();
 
+    const button = document.getElementById("submitBtn");
+    const status = document.getElementById("formStatus");
+
     if (!name || !phone || !service) {
-        alert("Please fill in all required fields.");
+        status.style.color = "#ff7777";
+        status.textContent =
+            "Please enter your name, phone number and requirement.";
         return;
     }
 
-    const text = `
-Hello Shree Creation !
+    button.disabled = true;
+    button.textContent = "SUBMITTING...";
+    status.textContent = "";
+    status.style.color = "#c9a875";
 
-I would like to enquire about your services.
+    try {
+        const response = await fetch(API_URL, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                name: name,
+                phone: phone,
+                service: service,
+                business: business,
+                message: message
+            })
+        });
 
-Name: ${name}
-Phone: ${phone}
-Business: ${business || "Not provided"}
-Service: ${service}
+        let result;
 
-Project Details:
-${message || "Not provided"}
+        try {
+            result = await response.json();
+        } catch {
+            throw new Error("The server returned an invalid response.");
+        }
 
-Please contact me.
-`;
+        if (!response.ok || !result.success) {
+            throw new Error(
+                result.message || "Your enquiry could not be submitted."
+            );
+        }
 
-    const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+        status.style.color = "#25D366";
+        status.textContent =
+            "Thank you! Your enquiry has been submitted successfully. Reference: " +
+            result.enquiryId;
 
-    window.open(url, "_blank");
+        form.reset();
 
+    } catch (error) {
+        console.error("Enquiry submission error:", error);
+
+        status.style.color = "#ff7777";
+        status.textContent =
+            "Unable to submit your enquiry. Please try again.";
+    } finally {
+        button.disabled = false;
+        button.textContent = "SEND ENQUIRY ↗";
+    }
 });
 
-// FLOATING WHATSAPP
+// FLOATING WHATSAPP BUTTON
 
 document.getElementById("whatsappButton").href =
     "https://wa.me/" + WHATSAPP_NUMBER;
